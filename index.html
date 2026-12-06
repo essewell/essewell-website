@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected work by Emmett Sewell, full-stack developer and Systems Engineering student in Vancouver, BC.">
+  <title>Emmett Sewell | Software & Systems</title>
+  <style>
+    :root { color-scheme: light; --ink:#182421; --quiet:#4a5d57; --line:#cedbd4; --accent:#165244; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#f7f9f5; color:var(--ink); font:1.0625rem/1.6 system-ui,sans-serif; }
+    main { max-width:54rem; margin:auto; padding:clamp(2rem,8vw,6rem) 1.25rem 3rem; }
+    h1,h2,h3,p { margin:0; }
+    h1 { font-size:clamp(2.6rem,8vw,5rem); line-height:1.02; letter-spacing:-.055em; }
+    h2 { font-size:1.25rem; margin-bottom:1rem; }
+    h3 { font-size:1.1rem; }
+    p + p,.role,.links { margin-top:.85rem; }
+    .intro { max-width:40rem; }
+    .label { margin-bottom:.65rem; font-size:.78rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+    .role,.note { color:var(--quiet); }
+    .links { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; }
+    a { color:var(--accent); text-underline-offset:.18em; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    section { margin-top:2.75rem; }
+    .work { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); }
+    article { border:1px solid var(--line); border-radius:.75rem; padding:1rem; background:#fff; }
+    article p { margin-top:.35rem; }
+    .featured { grid-column:1 / -1; background:#e8f0eb; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <p class="label">Software &amp; systems · Vancouver, BC</p>
+      <h1>Emmett Sewell</h1>
+      <p class="role">Full-stack developer at MAKE Projects · Systems Engineering student at SFU</p>
+      <p>I build software end to end, from the data model and architecture to the interface people use.</p>
+      <nav class="links" aria-label="Profiles">
+        <a href="https://github.com/essewell">GitHub</a>
+        <a href="https://www.linkedin.com/in/emmett-sewell">LinkedIn</a>
+      </nav>
+    </header>
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected work</h2>
+      <div class="work">
+        <article class="featured">
+          <h3>NAVIS · MAKE Projects</h3>
+          <p>Internal project management platform. I’m the sole developer and own the stack.</p>
+        </article>
+        <article>
+          <h3>Autonomous UAV</h3>
+          <p class="note">Python</p>
+          <p>A project in autonomous flight.</p>
+        </article>
+        <article>
+          <h3>blarkov</h3>
+          <p class="note">Kotlin / Android</p>
+          <p>An early prototype exploring what an extraction shooter could feel like on a phone.</p>
+        </article>
+        <article>
+          <h3>Your-life</h3>
+          <p>A personal dashboard for budgeting and tracking meals and macros from photos.</p>
+        </article>
+        <article>
+          <h3>Personal AI</h3>
+          <p>A local-first assistant for voice, tasks, and coding help on my own hardware.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
